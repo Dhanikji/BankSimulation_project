@@ -1,0 +1,2 @@
+This is a simple Java console application that simulates basic bank operations using Object-Oriented Programming (OOP) principles.
+Users can deposit money, withdraw money, check balance, and view transaction history.
